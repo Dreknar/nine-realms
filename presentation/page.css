@@ -1,0 +1,43 @@
+/* Styles for the palette page only. Shared look: presentation_style.css. */
+pre{font-size:14px;line-height:22px}
+button{border:0}
+.hero p{text-wrap:balance}
+.roles button:hover{background:color-mix(in srgb,var(--solid) 14%,transparent)}
+.roles span,.steps,.note,.muted{color:var(--muted)}
+.links{margin-top:36px}
+.ramp{display:grid;grid-template-columns:104px repeat(11,minmax(0,1fr));align-items:center;font-size:15px}
+.ramp button{height:38px;padding:0}
+.ramp button:hover,.ramp button:focus-visible{position:relative;z-index:1;outline:2px solid var(--ink);outline-offset:-2px}
+.ramp.lead{font-weight:700}.ramp.lead button{height:60px}
+.ramp:nth-child(2) button:nth-of-type(1){border-top-left-radius:10px}.ramp:nth-child(2) button:last-child{border-top-right-radius:10px}
+.ramp:last-child button:nth-of-type(1){border-bottom-left-radius:10px}.ramp:last-child button:last-child{border-bottom-right-radius:10px}
+.steps span{text-align:center;font-size:14px;padding-bottom:6px}
+#states{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:20px}
+.state{border:1px solid;border-radius:12px;padding:18px 20px;font-size:15px}.state b{display:block;font-size:18px}
+.sample{padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--background);color:var(--text)}
+#buttons{display:flex;flex-wrap:wrap;gap:10px}
+.solid{min-height:44px;padding:8px 16px;border-radius:10px;font-weight:700;background:var(--fill)}.solid:hover{background:var(--hover)}
+.badge{display:inline-block;padding:1px 10px;border:1px solid;border-radius:8px;font-weight:700;font-size:14px}
+.bar{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:14px;font-size:15px}.bar+.bar{margin-top:8px}
+.bar i{height:26px;border-radius:6px}
+.note{margin-top:14px}
+.well{color:var(--text)}
+#python{padding-inline:0}#python div{width:max-content;min-width:100%;padding-inline:20px}#python .active{background:var(--line_highlight)}
+#python i{display:inline-block;width:36px;color:var(--text_subtle);font-style:normal;user-select:none}
+#diff{padding-inline:0}#diff div{width:max-content;min-width:100%;padding:1px 20px}
+#ansi{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:16px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}#ansi i{height:28px}
+.search{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 16px;border:1px solid var(--edge);border-radius:12px;background:var(--well);color:var(--muted)}
+.search:focus-within{outline:2px solid var(--link);outline-offset:2px}
+.search input{flex:1;height:50px;border:0;outline:0;background:none;color:var(--ink);font:inherit}.search input::placeholder{color:var(--muted);opacity:1}
+#role_list{max-height:620px;overflow-y:auto;margin-top:8px;padding-right:6px}
+#role_list h3{margin:24px 0 10px}#role_list>p{margin-top:20px}
+.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:4px 12px}
+.roles button{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;column-gap:12px;padding:8px;border-radius:10px;background:none;text-align:left;font-size:15px;line-height:1.4}
+.roles i{grid-row:span 2;width:36px;height:36px;border:1px solid var(--edge);border-radius:10px}.roles b,.roles span{overflow-wrap:anywhere}.roles span{font-size:14px}
+.push{margin-left:auto}
+#toast{position:fixed;z-index:4;left:50%;bottom:24px;translate:-50% 0;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:12px;background:var(--ink);color:var(--page);opacity:0;visibility:hidden}
+#toast.visible{opacity:1;visibility:visible}
+@media(max-width:1080px){#states{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.ramp{grid-template-columns:78px repeat(11,minmax(0,1fr));font-size:13px}.steps span{font-size:13px;writing-mode:vertical-rl;justify-self:center}.scales_card{padding:16px 12px}.sample,.well{padding:14px}#terminal,#diff,#python{font-size:13px}}
+@media(max-width:520px){#states{grid-template-columns:minmax(0,1fr);gap:12px}.sample th,.sample td{padding-right:8px;font-size:14px}.push{padding-inline:12px}}
+@media(prefers-reduced-motion:no-preference){#toast{transition:opacity .15s,visibility .15s}}

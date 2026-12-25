@@ -1,0 +1,1527 @@
+{
+  "name": "Nine Realms",
+  "version": 1,
+  "color": {
+    "themes": [
+      {
+        "id": "dark",
+        "name": "Dark"
+      },
+      {
+        "id": "light",
+        "name": "Light"
+      }
+    ],
+    "tokens": [
+      {
+        "name": "background",
+        "value": {
+          "dark": "{black}",
+          "light": "{white}"
+        },
+        "usage": "Page and editor background."
+      },
+      {
+        "name": "surface",
+        "value": {
+          "dark": "{iron_950}",
+          "light": "{iron_50}"
+        },
+        "usage": "Panels, cards, sidebars on background."
+      },
+      {
+        "name": "surface_raised",
+        "value": {
+          "dark": "{iron_900}",
+          "light": "{iron_100}"
+        },
+        "usage": "Popovers, menus, table headers, inputs on surface."
+      },
+      {
+        "name": "surface_hover",
+        "value": {
+          "dark": "{iron_800}",
+          "light": "{iron_200}"
+        },
+        "usage": "Hovered rows and menu items. Use with text only."
+      },
+      {
+        "name": "selection",
+        "value": {
+          "dark": "{fjord_800}",
+          "light": "{fjord_200}"
+        },
+        "usage": "Selected text and rows. Use with text only."
+      },
+      {
+        "name": "line_highlight",
+        "value": {
+          "dark": "{fjord_950}",
+          "light": "{fjord_50}"
+        },
+        "usage": "Active line in the editor."
+      },
+      {
+        "name": "border_subtle",
+        "value": {
+          "dark": "{iron_800}",
+          "light": "{iron_200}"
+        },
+        "usage": "Decorative dividers. Below 3:1, never the only cue."
+      },
+      {
+        "name": "border",
+        "value": {
+          "dark": "{iron_500}",
+          "light": "{iron_600}"
+        },
+        "usage": "Inputs and controls. 3:1 on background, surface and surface_raised."
+      },
+      {
+        "name": "text",
+        "value": {
+          "dark": "{iron_100}",
+          "light": "{black}"
+        },
+        "usage": "Default text on background and every surface."
+      },
+      {
+        "name": "text_muted",
+        "value": {
+          "dark": "{iron_300}",
+          "light": "{iron_800}"
+        },
+        "usage": "Secondary text on background and every surface."
+      },
+      {
+        "name": "text_subtle",
+        "value": {
+          "dark": "{iron_400}",
+          "light": "{iron_700}"
+        },
+        "usage": "Captions and placeholders on background, surface and surface_raised."
+      },
+      {
+        "name": "text_disabled",
+        "value": {
+          "dark": "{iron_600}",
+          "light": "{iron_400}"
+        },
+        "usage": "Disabled labels only. Intentionally low contrast."
+      },
+      {
+        "name": "link",
+        "value": {
+          "dark": "{fjord_400}",
+          "light": "{fjord_600}"
+        },
+        "usage": "Links on background and surface."
+      },
+      {
+        "name": "focus_ring",
+        "value": {
+          "dark": "{rune_400}",
+          "light": "{fjord_600}"
+        },
+        "usage": "Solid 2px focus ring on every surface."
+      },
+      {
+        "name": "primary_fill",
+        "value": {
+          "dark": "{fjord_950}",
+          "light": "{fjord_100}"
+        },
+        "usage": "Block background for main actions and active state."
+      },
+      {
+        "name": "primary_border",
+        "value": {
+          "dark": "{fjord_600}",
+          "light": "{fjord_600}"
+        },
+        "usage": "Block frame for main actions and active state. 3:1 on its fill and background."
+      },
+      {
+        "name": "primary_text",
+        "value": {
+          "dark": "{fjord_300}",
+          "light": "{fjord_800}"
+        },
+        "usage": "Text and icons for main actions and active state on its fill, background and surface."
+      },
+      {
+        "name": "primary_solid",
+        "value": {
+          "dark": "{fjord_600}",
+          "light": "{fjord_700}"
+        },
+        "usage": "Strong fill for main actions and active state. Pair with primary_on_solid."
+      },
+      {
+        "name": "primary_solid_hover",
+        "value": {
+          "dark": "{fjord_700}",
+          "light": "{fjord_800}"
+        },
+        "usage": "Hover of primary_solid."
+      },
+      {
+        "name": "primary_on_solid",
+        "value": {
+          "dark": "{white}",
+          "light": "{white}"
+        },
+        "usage": "Text on primary_solid and its hover."
+      },
+      {
+        "name": "neutral_fill",
+        "value": {
+          "dark": "{iron_950}",
+          "light": "{iron_100}"
+        },
+        "usage": "Block background for secondary actions and inactive state."
+      },
+      {
+        "name": "neutral_border",
+        "value": {
+          "dark": "{iron_600}",
+          "light": "{iron_600}"
+        },
+        "usage": "Block frame for secondary actions and inactive state. 3:1 on its fill and background."
+      },
+      {
+        "name": "neutral_text",
+        "value": {
+          "dark": "{iron_300}",
+          "light": "{iron_800}"
+        },
+        "usage": "Text and icons for secondary actions and inactive state on its fill, background and surface."
+      },
+      {
+        "name": "neutral_solid",
+        "value": {
+          "dark": "{iron_600}",
+          "light": "{iron_700}"
+        },
+        "usage": "Strong fill for secondary actions and inactive state. Pair with neutral_on_solid."
+      },
+      {
+        "name": "neutral_solid_hover",
+        "value": {
+          "dark": "{iron_700}",
+          "light": "{iron_800}"
+        },
+        "usage": "Hover of neutral_solid."
+      },
+      {
+        "name": "neutral_on_solid",
+        "value": {
+          "dark": "{white}",
+          "light": "{white}"
+        },
+        "usage": "Text on neutral_solid and its hover."
+      },
+      {
+        "name": "info_fill",
+        "value": {
+          "dark": "{rune_950}",
+          "light": "{rune_100}"
+        },
+        "usage": "Block background for information."
+      },
+      {
+        "name": "info_border",
+        "value": {
+          "dark": "{rune_600}",
+          "light": "{rune_600}"
+        },
+        "usage": "Block frame for information. 3:1 on its fill and background."
+      },
+      {
+        "name": "info_text",
+        "value": {
+          "dark": "{rune_300}",
+          "light": "{rune_800}"
+        },
+        "usage": "Text and icons for information on its fill, background and surface."
+      },
+      {
+        "name": "info_solid",
+        "value": {
+          "dark": "{rune_600}",
+          "light": "{rune_700}"
+        },
+        "usage": "Strong fill for information. Pair with info_on_solid."
+      },
+      {
+        "name": "info_solid_hover",
+        "value": {
+          "dark": "{rune_700}",
+          "light": "{rune_800}"
+        },
+        "usage": "Hover of info_solid."
+      },
+      {
+        "name": "info_on_solid",
+        "value": {
+          "dark": "{white}",
+          "light": "{white}"
+        },
+        "usage": "Text on info_solid and its hover."
+      },
+      {
+        "name": "success_fill",
+        "value": {
+          "dark": "{yggdrasil_950}",
+          "light": "{yggdrasil_100}"
+        },
+        "usage": "Block background for success."
+      },
+      {
+        "name": "success_border",
+        "value": {
+          "dark": "{yggdrasil_600}",
+          "light": "{yggdrasil_600}"
+        },
+        "usage": "Block frame for success. 3:1 on its fill and background."
+      },
+      {
+        "name": "success_text",
+        "value": {
+          "dark": "{yggdrasil_300}",
+          "light": "{yggdrasil_800}"
+        },
+        "usage": "Text and icons for success on its fill, background and surface."
+      },
+      {
+        "name": "success_solid",
+        "value": {
+          "dark": "{yggdrasil_600}",
+          "light": "{yggdrasil_700}"
+        },
+        "usage": "Strong fill for success. Pair with success_on_solid."
+      },
+      {
+        "name": "success_solid_hover",
+        "value": {
+          "dark": "{yggdrasil_700}",
+          "light": "{yggdrasil_800}"
+        },
+        "usage": "Hover of success_solid."
+      },
+      {
+        "name": "success_on_solid",
+        "value": {
+          "dark": "{white}",
+          "light": "{white}"
+        },
+        "usage": "Text on success_solid and its hover."
+      },
+      {
+        "name": "warning_fill",
+        "value": {
+          "dark": "{brass_950}",
+          "light": "{brass_100}"
+        },
+        "usage": "Block background for warning."
+      },
+      {
+        "name": "warning_border",
+        "value": {
+          "dark": "{brass_600}",
+          "light": "{brass_600}"
+        },
+        "usage": "Block frame for warning. 3:1 on its fill and background."
+      },
+      {
+        "name": "warning_text",
+        "value": {
+          "dark": "{brass_300}",
+          "light": "{brass_800}"
+        },
+        "usage": "Text and icons for warning on its fill, background and surface."
+      },
+      {
+        "name": "warning_solid",
+        "value": {
+          "dark": "{brass_600}",
+          "light": "{brass_700}"
+        },
+        "usage": "Strong fill for warning. Pair with warning_on_solid."
+      },
+      {
+        "name": "warning_solid_hover",
+        "value": {
+          "dark": "{brass_700}",
+          "light": "{brass_800}"
+        },
+        "usage": "Hover of warning_solid."
+      },
+      {
+        "name": "warning_on_solid",
+        "value": {
+          "dark": "{white}",
+          "light": "{white}"
+        },
+        "usage": "Text on warning_solid and its hover."
+      },
+      {
+        "name": "danger_fill",
+        "value": {
+          "dark": "{blood_950}",
+          "light": "{blood_100}"
+        },
+        "usage": "Block background for errors and destructive actions."
+      },
+      {
+        "name": "danger_border",
+        "value": {
+          "dark": "{blood_600}",
+          "light": "{blood_600}"
+        },
+        "usage": "Block frame for errors and destructive actions. 3:1 on its fill and background."
+      },
+      {
+        "name": "danger_text",
+        "value": {
+          "dark": "{blood_300}",
+          "light": "{blood_800}"
+        },
+        "usage": "Text and icons for errors and destructive actions on its fill, background and surface."
+      },
+      {
+        "name": "danger_solid",
+        "value": {
+          "dark": "{blood_600}",
+          "light": "{blood_700}"
+        },
+        "usage": "Strong fill for errors and destructive actions. Pair with danger_on_solid."
+      },
+      {
+        "name": "danger_solid_hover",
+        "value": {
+          "dark": "{blood_700}",
+          "light": "{blood_800}"
+        },
+        "usage": "Hover of danger_solid."
+      },
+      {
+        "name": "danger_on_solid",
+        "value": {
+          "dark": "{white}",
+          "light": "{white}"
+        },
+        "usage": "Text on danger_solid and its hover."
+      },
+      {
+        "name": "syntax_comment",
+        "value": {
+          "dark": "{iron_500}",
+          "light": "{iron_600}"
+        },
+        "usage": "Comments. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_punctuation",
+        "value": {
+          "dark": "{iron_300}",
+          "light": "{iron_700}"
+        },
+        "usage": "Brackets, commas, separators. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_operator",
+        "value": {
+          "dark": "{rune_400}",
+          "light": "{rune_600}"
+        },
+        "usage": "Operators. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_variable",
+        "value": {
+          "dark": "{iron_100}",
+          "light": "{black}"
+        },
+        "usage": "Variables and plain code. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_parameter",
+        "value": {
+          "dark": "{bone_200}",
+          "light": "{bone_700}"
+        },
+        "usage": "Function parameters. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_property",
+        "value": {
+          "dark": "{rune_200}",
+          "light": "{rune_800}"
+        },
+        "usage": "Object properties and fields. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_keyword",
+        "value": {
+          "dark": "{fjord_400}",
+          "light": "{fjord_600}"
+        },
+        "usage": "Keywords and storage modifiers. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_function",
+        "value": {
+          "dark": "{brass_400}",
+          "light": "{brass_700}"
+        },
+        "usage": "Function and method names. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_type",
+        "value": {
+          "dark": "{verdigris_400}",
+          "light": "{verdigris_600}"
+        },
+        "usage": "Classes, types, interfaces. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_string",
+        "value": {
+          "dark": "{plague_400}",
+          "light": "{plague_600}"
+        },
+        "usage": "Strings. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_escape",
+        "value": {
+          "dark": "{rust_400}",
+          "light": "{rust_600}"
+        },
+        "usage": "Escape sequences and regular expressions. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_number",
+        "value": {
+          "dark": "{thistle_400}",
+          "light": "{thistle_600}"
+        },
+        "usage": "Numbers and booleans. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_constant",
+        "value": {
+          "dark": "{warp_400}",
+          "light": "{warp_700}"
+        },
+        "usage": "Constants and enum members. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_decorator",
+        "value": {
+          "dark": "{rust_500}",
+          "light": "{rust_700}"
+        },
+        "usage": "Decorators, annotations, macros. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_tag",
+        "value": {
+          "dark": "{kraken_300}",
+          "light": "{kraken_700}"
+        },
+        "usage": "Markup tags. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_attribute",
+        "value": {
+          "dark": "{brass_400}",
+          "light": "{brass_700}"
+        },
+        "usage": "Markup attributes. On background, surface and line_highlight."
+      },
+      {
+        "name": "syntax_invalid",
+        "value": {
+          "dark": "{blood_400}",
+          "light": "{blood_600}"
+        },
+        "usage": "Invalid or deprecated code. Add an underline. On background, surface and line_highlight."
+      },
+      {
+        "name": "diff_added_fill",
+        "value": {
+          "dark": "{yggdrasil_950}",
+          "light": "{yggdrasil_100}"
+        },
+        "usage": "Added line background."
+      },
+      {
+        "name": "diff_added_highlight",
+        "value": {
+          "dark": "{yggdrasil_800}",
+          "light": "{yggdrasil_200}"
+        },
+        "usage": "Added words inside the line. Use with text only."
+      },
+      {
+        "name": "diff_added_text",
+        "value": {
+          "dark": "{yggdrasil_400}",
+          "light": "{yggdrasil_700}"
+        },
+        "usage": "Added marker in the gutter, on its fill."
+      },
+      {
+        "name": "diff_removed_fill",
+        "value": {
+          "dark": "{blood_950}",
+          "light": "{blood_100}"
+        },
+        "usage": "Removed line background."
+      },
+      {
+        "name": "diff_removed_highlight",
+        "value": {
+          "dark": "{blood_800}",
+          "light": "{blood_200}"
+        },
+        "usage": "Removed words inside the line. Use with text only."
+      },
+      {
+        "name": "diff_removed_text",
+        "value": {
+          "dark": "{blood_400}",
+          "light": "{blood_700}"
+        },
+        "usage": "Removed marker in the gutter, on its fill."
+      },
+      {
+        "name": "diff_modified_fill",
+        "value": {
+          "dark": "{brass_950}",
+          "light": "{brass_100}"
+        },
+        "usage": "Modified line background."
+      },
+      {
+        "name": "diff_modified_highlight",
+        "value": {
+          "dark": "{brass_800}",
+          "light": "{brass_200}"
+        },
+        "usage": "Modified words inside the line. Use with text only."
+      },
+      {
+        "name": "diff_modified_text",
+        "value": {
+          "dark": "{brass_400}",
+          "light": "{brass_700}"
+        },
+        "usage": "Modified marker in the gutter, on its fill."
+      },
+      {
+        "name": "chart_1",
+        "value": {
+          "dark": "{fjord_600}",
+          "light": "{fjord_600}"
+        },
+        "usage": "Chart series 1. Assign in order, label directly."
+      },
+      {
+        "name": "chart_2",
+        "value": {
+          "dark": "{bone_400}",
+          "light": "{bone_600}"
+        },
+        "usage": "Chart series 2. Assign in order, label directly."
+      },
+      {
+        "name": "chart_3",
+        "value": {
+          "dark": "{rust_600}",
+          "light": "{rust_800}"
+        },
+        "usage": "Chart series 3. Assign in order, label directly."
+      },
+      {
+        "name": "chart_4",
+        "value": {
+          "dark": "{verdigris_600}",
+          "light": "{verdigris_500}"
+        },
+        "usage": "Chart series 4. Assign in order, label directly."
+      },
+      {
+        "name": "chart_5",
+        "value": {
+          "dark": "{warp_400}",
+          "light": "{warp_800}"
+        },
+        "usage": "Chart series 5. Assign in order, label directly."
+      },
+      {
+        "name": "chart_6",
+        "value": {
+          "dark": "{brass_500}",
+          "light": "{brass_500}"
+        },
+        "usage": "Chart series 6. Assign in order, label directly."
+      },
+      {
+        "name": "ansi_black",
+        "value": {
+          "dark": "{iron_900}",
+          "light": "{black}"
+        },
+        "usage": "Terminal black."
+      },
+      {
+        "name": "ansi_red",
+        "value": {
+          "dark": "{blood_500}",
+          "light": "{blood_700}"
+        },
+        "usage": "Terminal red."
+      },
+      {
+        "name": "ansi_green",
+        "value": {
+          "dark": "{yggdrasil_500}",
+          "light": "{yggdrasil_700}"
+        },
+        "usage": "Terminal green."
+      },
+      {
+        "name": "ansi_yellow",
+        "value": {
+          "dark": "{brass_500}",
+          "light": "{brass_700}"
+        },
+        "usage": "Terminal yellow."
+      },
+      {
+        "name": "ansi_blue",
+        "value": {
+          "dark": "{fjord_500}",
+          "light": "{fjord_700}"
+        },
+        "usage": "Terminal blue."
+      },
+      {
+        "name": "ansi_magenta",
+        "value": {
+          "dark": "{warp_500}",
+          "light": "{warp_700}"
+        },
+        "usage": "Terminal magenta."
+      },
+      {
+        "name": "ansi_cyan",
+        "value": {
+          "dark": "{rune_500}",
+          "light": "{rune_700}"
+        },
+        "usage": "Terminal cyan."
+      },
+      {
+        "name": "ansi_white",
+        "value": {
+          "dark": "{iron_200}",
+          "light": "{iron_600}"
+        },
+        "usage": "Terminal white."
+      },
+      {
+        "name": "ansi_bright_black",
+        "value": {
+          "dark": "{iron_500}",
+          "light": "{iron_700}"
+        },
+        "usage": "Terminal bright black."
+      },
+      {
+        "name": "ansi_bright_red",
+        "value": {
+          "dark": "{blood_400}",
+          "light": "{blood_600}"
+        },
+        "usage": "Terminal bright red."
+      },
+      {
+        "name": "ansi_bright_green",
+        "value": {
+          "dark": "{yggdrasil_400}",
+          "light": "{yggdrasil_600}"
+        },
+        "usage": "Terminal bright green."
+      },
+      {
+        "name": "ansi_bright_yellow",
+        "value": {
+          "dark": "{brass_300}",
+          "light": "{brass_600}"
+        },
+        "usage": "Terminal bright yellow."
+      },
+      {
+        "name": "ansi_bright_blue",
+        "value": {
+          "dark": "{fjord_400}",
+          "light": "{fjord_600}"
+        },
+        "usage": "Terminal bright blue."
+      },
+      {
+        "name": "ansi_bright_magenta",
+        "value": {
+          "dark": "{warp_400}",
+          "light": "{warp_600}"
+        },
+        "usage": "Terminal bright magenta."
+      },
+      {
+        "name": "ansi_bright_cyan",
+        "value": {
+          "dark": "{rune_300}",
+          "light": "{rune_600}"
+        },
+        "usage": "Terminal bright cyan."
+      },
+      {
+        "name": "ansi_bright_white",
+        "value": {
+          "dark": "{iron_50}",
+          "light": "{iron_500}"
+        },
+        "usage": "Terminal bright white."
+      },
+      {
+        "name": "black",
+        "value": "#000000",
+        "usage": "Absolute base for default text and background."
+      },
+      {
+        "name": "white",
+        "value": "#ffffff",
+        "usage": "Absolute base for default text and background."
+      },
+      {
+        "name": "fjord_50",
+        "value": "#eaeff5",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_100",
+        "value": "#cdd7e3",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_200",
+        "value": "#b8c9dd",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_300",
+        "value": "#9db9d9",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_400",
+        "value": "#7da7d6",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_500",
+        "value": "#5d8ec4",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_600",
+        "value": "#39699d",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_700",
+        "value": "#25507e",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_800",
+        "value": "#193b5f",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_900",
+        "value": "#0f263f",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "fjord_950",
+        "value": "#041324",
+        "usage": "Main blue. Cold deep water under a winter sky."
+      },
+      {
+        "name": "rune_50",
+        "value": "#eaf0f2",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_100",
+        "value": "#ccd8dc",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_200",
+        "value": "#b7cbd3",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_300",
+        "value": "#9bbcc8",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_400",
+        "value": "#7aacbe",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_500",
+        "value": "#5894a9",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_600",
+        "value": "#327083",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_700",
+        "value": "#1e5668",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_800",
+        "value": "#123f4d",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_900",
+        "value": "#0b2933",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "rune_950",
+        "value": "#03161c",
+        "usage": "Ice blue. Carved rune light, frost."
+      },
+      {
+        "name": "kraken_50",
+        "value": "#edeef5",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_100",
+        "value": "#d2d5e2",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_200",
+        "value": "#c1c6dc",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_300",
+        "value": "#adb4d7",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_400",
+        "value": "#969fd3",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_500",
+        "value": "#7c86c1",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_600",
+        "value": "#59629a",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_700",
+        "value": "#424a7b",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_800",
+        "value": "#30355c",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_900",
+        "value": "#1f233d",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "kraken_950",
+        "value": "#0e1123",
+        "usage": "Indigo. The deep sea below the fjord."
+      },
+      {
+        "name": "iron_50",
+        "value": "#eeeeef",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_100",
+        "value": "#d4d6d8",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_200",
+        "value": "#c5c8cb",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_300",
+        "value": "#b2b6bb",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_400",
+        "value": "#9da4ab",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_500",
+        "value": "#848c94",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_600",
+        "value": "#606870",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_700",
+        "value": "#494f56",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_800",
+        "value": "#353a3f",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_900",
+        "value": "#22262a",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "iron_950",
+        "value": "#101316",
+        "usage": "Cool neutral. Forged iron and ash."
+      },
+      {
+        "name": "bone_50",
+        "value": "#efeeec",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_100",
+        "value": "#d8d5d1",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_200",
+        "value": "#cbc7bf",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_300",
+        "value": "#bcb5a8",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_400",
+        "value": "#aca28f",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_500",
+        "value": "#948974",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_600",
+        "value": "#706551",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_700",
+        "value": "#574d3b",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_800",
+        "value": "#40382a",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_900",
+        "value": "#2a251b",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "bone_950",
+        "value": "#16120b",
+        "usage": "Warm neutral. Bone, vellum and old parchment."
+      },
+      {
+        "name": "verdigris_50",
+        "value": "#eaf0ef",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_100",
+        "value": "#cdd9d7",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_200",
+        "value": "#b9ccc9",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_300",
+        "value": "#9ebdb8",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_400",
+        "value": "#7eaea7",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_500",
+        "value": "#5e978f",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_600",
+        "value": "#39726b",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_700",
+        "value": "#245952",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_800",
+        "value": "#18413c",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_900",
+        "value": "#0f2b27",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "verdigris_950",
+        "value": "#041614",
+        "usage": "Teal. Oxidised copper and bronze."
+      },
+      {
+        "name": "yggdrasil_50",
+        "value": "#ebf0ec",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_100",
+        "value": "#cfd9d0",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_200",
+        "value": "#bccdbe",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_300",
+        "value": "#a2bea7",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_400",
+        "value": "#85af8d",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_500",
+        "value": "#679971",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_600",
+        "value": "#43744e",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_700",
+        "value": "#2e5a38",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_800",
+        "value": "#204228",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_900",
+        "value": "#142b19",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "yggdrasil_950",
+        "value": "#07170a",
+        "usage": "Green. Dark needles of the world tree."
+      },
+      {
+        "name": "plague_50",
+        "value": "#eeefe9",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_100",
+        "value": "#d5d7cc",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_200",
+        "value": "#c6cab6",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_300",
+        "value": "#b4ba9a",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_400",
+        "value": "#a0a978",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_500",
+        "value": "#889157",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_600",
+        "value": "#646c34",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_700",
+        "value": "#4c5320",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_800",
+        "value": "#383d15",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_900",
+        "value": "#24280c",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "plague_950",
+        "value": "#121403",
+        "usage": "Olive. Rot, moss and field uniforms."
+      },
+      {
+        "name": "brass_50",
+        "value": "#f2eee8",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_100",
+        "value": "#dcd5c9",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_200",
+        "value": "#d2c6b1",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_300",
+        "value": "#c6b391",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_400",
+        "value": "#bb9f6a",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_500",
+        "value": "#a68545",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_600",
+        "value": "#81611e",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_700",
+        "value": "#654906",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_800",
+        "value": "#4b3502",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_900",
+        "value": "#322202",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "brass_950",
+        "value": "#1b1100",
+        "usage": "Gold. Tarnished brass trim."
+      },
+      {
+        "name": "rust_50",
+        "value": "#f4ede9",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_100",
+        "value": "#e1d2ca",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_200",
+        "value": "#dbc2b4",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_300",
+        "value": "#d4ac96",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_400",
+        "value": "#ce9473",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_500",
+        "value": "#bb7851",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_600",
+        "value": "#94542d",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_700",
+        "value": "#753d1a",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_800",
+        "value": "#582c10",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_900",
+        "value": "#3a1c09",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "rust_950",
+        "value": "#210c02",
+        "usage": "Orange. Corroded armour plate."
+      },
+      {
+        "name": "blood_50",
+        "value": "#f7ebea",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_100",
+        "value": "#e6d0cd",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_200",
+        "value": "#e3bdb9",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_300",
+        "value": "#e0a59f",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_400",
+        "value": "#de8881",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_500",
+        "value": "#cd6962",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_600",
+        "value": "#a34440",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_700",
+        "value": "#832e2c",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_800",
+        "value": "#621f1e",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_900",
+        "value": "#421412",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "blood_950",
+        "value": "#260706",
+        "usage": "Red. Dried blood and wax seals."
+      },
+      {
+        "name": "thistle_50",
+        "value": "#f4ecef",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_100",
+        "value": "#e0d1d6",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_200",
+        "value": "#d8c0c8",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_300",
+        "value": "#d0a9b8",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_400",
+        "value": "#c990a6",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_500",
+        "value": "#b5748e",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_600",
+        "value": "#8e506a",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_700",
+        "value": "#703a51",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_800",
+        "value": "#54293c",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_900",
+        "value": "#381a27",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "thistle_950",
+        "value": "#1f0b14",
+        "usage": "Wine rose. Faded heraldic cloth."
+      },
+      {
+        "name": "warp_50",
+        "value": "#f0edf3",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_100",
+        "value": "#dad3de",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_200",
+        "value": "#cec2d6",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_300",
+        "value": "#c0adcd",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_400",
+        "value": "#b396c5",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_500",
+        "value": "#9d7bb2",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_600",
+        "value": "#78578b",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_700",
+        "value": "#5d416e",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_800",
+        "value": "#452e52",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_900",
+        "value": "#2d1e37",
+        "usage": "Violet. Unnatural storm light."
+      },
+      {
+        "name": "warp_950",
+        "value": "#180d1e",
+        "usage": "Violet. Unnatural storm light."
+      }
+    ]
+  }
+}

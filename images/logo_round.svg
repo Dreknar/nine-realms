@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 52 408 408" role="img" aria-labelledby="logo_title">
+<title id="logo_title">Nine Realms: a round shield with nine fields</title>
+<circle cx="256" cy="256" r="188" fill="#041324" stroke="#9da4ab" stroke-width="24"/>
+<g stroke-width="14" stroke-linejoin="round">
+<path fill="#bb9f6a" stroke="#bb9f6a" d="M241.1 178.4L212.2 99.0A163 163 0 0 1 299.8 99.0L270.9 178.4A79 79 0 0 0 241.1 178.4Z"/>
+<path fill="#5d8ec4" stroke="#5d8ec4" d="M294.4 187.0L323.3 107.6A163 163 0 0 1 390.5 163.9L317.3 206.2A79 79 0 0 0 294.4 187.0Z"/>
+<path fill="#cd6962" stroke="#cd6962" d="M329.8 227.8L403.0 185.6A163 163 0 0 1 418.2 271.9L335.0 257.2A79 79 0 0 0 329.8 227.8Z"/>
+<path fill="#7aacbe" stroke="#7aacbe" d="M330.6 281.9L413.9 296.5A163 163 0 0 1 370.0 372.5L315.7 307.7A79 79 0 0 0 330.6 281.9Z"/>
+<path fill="#bb7851" stroke="#bb7851" d="M296.6 323.8L350.9 388.5A163 163 0 0 1 268.5 418.5L268.5 334.0A79 79 0 0 0 296.6 323.8Z"/>
+<path fill="#9d7bb2" stroke="#9d7bb2" d="M243.5 334.0L243.5 418.5A163 163 0 0 1 161.1 388.5L215.4 323.8A79 79 0 0 0 243.5 334.0Z"/>
+<path fill="#a0a978" stroke="#a0a978" d="M196.3 307.7L142.0 372.5A163 163 0 0 1 98.1 296.5L181.4 281.9A79 79 0 0 0 196.3 307.7Z"/>
+<path fill="#bcb5a8" stroke="#bcb5a8" d="M177.0 257.2L93.8 271.9A163 163 0 0 1 109.0 185.6L182.2 227.8A79 79 0 0 0 177.0 257.2Z"/>
+<path fill="#679971" stroke="#679971" d="M194.7 206.2L121.5 163.9A163 163 0 0 1 188.7 107.6L217.6 187.0A79 79 0 0 0 194.7 206.2Z"/>
+</g>
+<g fill="#d4d6d8">
+<circle cx="320.3" cy="79.3" r="6"/>
+<circle cx="418.8" cy="162.0" r="6"/>
+<circle cx="441.1" cy="288.6" r="6"/>
+<circle cx="376.8" cy="400.0" r="6"/>
+<circle cx="256.0" cy="444.0" r="6"/>
+<circle cx="135.2" cy="400.0" r="6"/>
+<circle cx="70.9" cy="288.6" r="6"/>
+<circle cx="93.2" cy="162.0" r="6"/>
+<circle cx="191.7" cy="79.3" r="6"/>
+</g>
+<circle cx="256" cy="256" r="52" fill="#c5c8cb"/>
+<circle cx="256" cy="256" r="20" fill="#848c94"/>
+</svg>

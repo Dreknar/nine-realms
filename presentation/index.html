@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nine Realms</title>
+<meta name="claude:search" content="Presentation of Nine Realms, a GrimDark color palette with dark and light themes. Copy colors from the scales and search the roles for interfaces, code, terminals and charts.">
+<script>document.documentElement.dataset.theme ||= matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";</script>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="palette.css">
+<link rel="stylesheet" href="presentation_style.css">
+<link rel="stylesheet" href="page.css">
+</head><body>
+<!-- Icons: Lucide, ISC License, https://lucide.dev/license -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="icon_menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></symbol>
+<symbol id="icon_moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></symbol>
+<symbol id="icon_sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol>
+<symbol id="icon_swatch_book" viewBox="0 0 24 24"><path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z" /> <path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7" /> <path d="M 7 17h.01" /> <path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8" /></symbol>
+<symbol id="icon_app_window" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /> <path d="M10 4v4" /> <path d="M2 8h20" /> <path d="M6 4v4" /></symbol>
+<symbol id="icon_code_xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></symbol>
+<symbol id="icon_tags" viewBox="0 0 24 24"><path d="m15 5 6.3 6.3a2.4 2.4 0 0 1 0 3.4L17 19" /> <path d="M9.586 5.586A2 2 0 0 0 8.172 5H3a1 1 0 0 0-1 1v5.172a2 2 0 0 0 .586 1.414L8.29 18.29a2.426 2.426 0 0 0 3.42 0l3.58-3.58a2.426 2.426 0 0 0 0-3.42z" /> <circle cx="6.5" cy="9.5" r=".5" fill="currentColor" /></symbol>
+<symbol id="icon_braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" /> <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" /></symbol>
+<symbol id="icon_copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+<symbol id="icon_arrow_right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="icon_mouse_pointer_click" viewBox="0 0 24 24"><path d="M14 4.1 12 6" /> <path d="m5.1 8-2.9-.8" /> <path d="m6 12-1.9 2" /> <path d="M7.2 2.2 8 5.1" /> <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></symbol>
+<symbol id="icon_chart_bar" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M7 16h8" /> <path d="M7 11h12" /> <path d="M7 6h3" /></symbol>
+<symbol id="icon_table_2" viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" /></symbol>
+<symbol id="icon_file_diff" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M9 10h6" /> <path d="M12 13V7" /> <path d="M9 17h6" /></symbol>
+<symbol id="icon_terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /> <line x1="12" x2="20" y1="19" y2="19" /></symbol>
+<symbol id="icon_search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" /></symbol>
+<symbol id="icon_package_open" viewBox="0 0 24 24"><path d="M12 22v-9" /> <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" /> <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" /> <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" /></symbol>
+<symbol id="icon_contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 18a6 6 0 0 0 0-12v12z" /></symbol>
+</svg>
+<aside class="sidebar" id="sidebar"><a class="brand" href="#top"><img src="window.svg" alt="">Nine Realms</a>
+<nav class="menu" aria-label="Sections"><a href="#scales"><svg class="icon" aria-hidden="true"><use href="#icon_swatch_book"/></svg>Scales</a><a href="#interface"><svg class="icon" aria-hidden="true"><use href="#icon_app_window"/></svg>Interface</a><a href="#code"><svg class="icon" aria-hidden="true"><use href="#icon_code_xml"/></svg>Code and terminal</a><a href="#roles"><svg class="icon" aria-hidden="true"><use href="#icon_tags"/></svg>Roles</a><a href="#usage"><svg class="icon" aria-hidden="true"><use href="#icon_braces"/></svg>Usage</a></nav>
+<p class="sidebar_note">13 scales, 98 roles<br>MIT License</p></aside>
+<header class="topbar"><button class="menu_button" type="button" aria-label="Menu" aria-controls="sidebar" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#icon_menu"/></svg></button><span class="topbar_title">Scales</span>
+<div class="switch" role="group" aria-label="Theme"><button type="button" data-mode="dark" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#icon_moon"/></svg>Dark</button><button type="button" data-mode="light" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon_sun"/></svg>Light</button></div></header>
+<main class="page">
+<div class="hero" id="top"><span class="glass"><img src="window.svg" width="300" height="300" alt=""></span><h1>Nine Realms</h1><p>A GrimDark palette of cold iron, deep water and tarnished gold.</p></div>
+<div class="cards links"><a class="card wide action primary" href="#usage"><span class="tile fjord"><svg class="icon" aria-hidden="true"><use href="#icon_package_open"/></svg></span><div><h3>Use it in a project</h3><p>One CSS file, no dependencies</p></div><span class="go"><svg class="icon" aria-hidden="true"><use href="#icon_arrow_right"/></svg></span></a>
+<a class="card wide action" href="#roles"><span class="tile brass"><svg class="icon" aria-hidden="true"><use href="#icon_tags"/></svg></span><div><h3>All roles</h3><p>Search names and colors</p></div><span class="go"><svg class="icon" aria-hidden="true"><use href="#icon_arrow_right"/></svg></span></a></div>
+<section id="scales"><header class="section_head"><h2>13 scales, 11 shades each</h2><p>The same number means similar lightness in every scale. Click a shade to copy its color.</p></header>
+<div class="card scales_card"><div id="ramps"></div></div></section>
+
+<section id="interface"><header class="section_head"><h2>Interface</h2><p>Every state has a frame, a fill and a text color. Always pair the color with a word or an icon.</p></header>
+<div id="states"></div><div class="cards"><div class="card wide"><div class="card_head"><span class="tile fjord"><svg class="icon" aria-hidden="true"><use href="#icon_mouse_pointer_click"/></svg></span><h3>Buttons</h3></div><div class="sample"><div id="buttons"></div></div></div><div class="card wide"><div class="card_head"><span class="tile iron"><svg class="icon" aria-hidden="true"><use href="#icon_table_2"/></svg></span><h3>Table</h3></div><div class="sample table_wrap"><table><thead><tr><th>Node</th><th>Role</th><th>State</th></tr></thead><tbody id="nodes"></tbody></table></div></div><div class="card full"><div class="card_head"><span class="tile warp"><svg class="icon" aria-hidden="true"><use href="#icon_chart_bar"/></svg></span><h3>Charts</h3></div><div class="sample" id="chart"></div><p class="note">Six series chosen to stay distinct with color blindness. Sample values.</p></div></div></section>
+
+<section id="code"><header class="section_head"><h2>Code and terminal</h2><p>Blue carries the structure, gold marks functions, teal marks types and olive marks strings.</p></header>
+<div class="cards"><div class="card full"><div class="card_head"><span class="tile brass"><svg class="icon" aria-hidden="true"><use href="#icon_code_xml"/></svg></span><h3>Python</h3></div><pre class="well" id="python" tabindex="0" aria-label="Python code sample"></pre></div><div class="card wide"><div class="card_head"><span class="tile yggdrasil"><svg class="icon" aria-hidden="true"><use href="#icon_file_diff"/></svg></span><h3>Diff</h3></div><pre class="well" id="diff" tabindex="0" aria-label="Diff sample"></pre></div><div class="card wide"><div class="card_head"><span class="tile rust"><svg class="icon" aria-hidden="true"><use href="#icon_terminal"/></svg></span><h3>Terminal</h3></div><pre class="well" id="terminal" tabindex="0" aria-label="Terminal sample"></pre><div id="ansi"></div></div></div></section>
+
+<section id="roles"><header class="section_head"><h2>98 roles instead of raw colors</h2><p>A role points to a different shade in each theme. Click a name to copy it as a CSS variable.</p></header>
+<div class="card"><label class="search" for="role_query"><svg class="icon" aria-hidden="true"><use href="#icon_search"/></svg><input id="role_query" type="search" aria-label="Search roles" placeholder="e.g. success, border, keyword" autocomplete="off"><span id="role_count" aria-live="polite"></span></label><div id="role_list"></div></div></section>
+
+<section id="usage"><header class="section_head"><h2>Use it in a project</h2><p>The palette is plain CSS variables and JSON files.</p></header>
+<div class="cards"><div class="card wide primary"><div class="card_head"><span class="tile fjord"><svg class="icon" aria-hidden="true"><use href="#icon_package_open"/></svg></span><h3>Three steps</h3></div><ol><li>Copy <code>dist/nine_realms_tokens.css</code> into your project.</li><li>Set <code>data-theme</code> to <code>dark</code> or <code>light</code> on the <code>html</code> element.</li><li>Use roles such as <code>var(--success_border)</code>, not raw shades.</li></ol></div><div class="card wide"><div class="card_head"><span class="tile verdigris"><svg class="icon" aria-hidden="true"><use href="#icon_contrast"/></svg></span><h3>Readability</h3></div><p>A script checks 334 color pairs. Main text has at least 7:1, other text 4.5:1, frames and charts 3:1.</p><p>Success green and error red look alike with color blindness, so color must never be the only cue.</p></div><div class="card full"><div class="card_head"><span class="tile kraken"><svg class="icon" aria-hidden="true"><use href="#icon_braces"/></svg></span><h3>Example</h3><button class="button quiet push" id="copy_usage" type="button"><svg class="icon" aria-hidden="true"><use href="#icon_copy"/></svg>Copy</button></div><pre class="well" id="usage_code" tabindex="0" aria-label="Usage example"></pre></div></div></section>
+
+</main>
+<footer class="footer"><svg class="runes" viewBox="0 0 246 32" role="img" aria-label="Codeheim written in runes"><path d="M14 6L4 16L14 26M39 17L31 10L39 3L47 10L31 27M39 17L47 27M66 4V28M66 5L82 27M82 4V28M82 5L66 27M100 28V4L109 12L118 4V28M136 4V28M136 11L152 19M152 4V28M170 28V4L179 12L188 4V28M206 4V28M224 28V4L240 16M240 28V4L224 16"/></svg>Inspired by Norse mythology and the Warhammer 40,000 universe. Unofficial fan project, not affiliated with Games Workshop.</footer>
+<div id="toast" role="status"></div>
+<script src="palette_data.js"></script>
+<script src="page.js"></script>
+<script src="presentation_style.js"></script>
+</body></html>

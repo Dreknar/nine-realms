@@ -1,6 +1,6 @@
 # Accessibility
 
-`scripts/build_palette.py` checks 334 color pairs with the WCAG 2 contrast formula and writes nothing if one fails.
+`scripts/build_palette.py` checks 380 color pairs with the WCAG 2 contrast formula and writes nothing if one fails.
 
 | Pair | Minimum |
 |---|---|
@@ -10,13 +10,15 @@
 
 ## Long sessions
 
-In the dark theme, `text` is `iron_100` instead of pure white. This lowers its contrast on black from 21:1 to 14:1, which is easier on the eyes and still far above the 7:1 minimum.
+The dark theme never uses pure black as a ground. `background` is `niflheim_975` (#0d141d), a near-black navy, and `text` is `iron_100` instead of pure white. Together they give about 14:1 instead of the harsh 21:1 of white on black, still far above the 7:1 minimum.
+
+Colored text sits on steps `300` and `400`, which are light and only moderately saturated. `black` is meant for text in the light theme.
 
 ## Deliberate exceptions
 
 - `text_disabled` is for disabled labels only.
 - `border_subtle` is decorative and must not be the only cue.
-- `ansi_bright_white` in the light theme is checked at 3:1, and `ansi_black` is not checked.
+- `ansi_black` is not checked.
 
 ## Color vision
 

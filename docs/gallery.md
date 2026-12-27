@@ -4,7 +4,7 @@ Every element in the dark theme, then in the light theme.
 
 ## Color scales
 
-Thirteen scales, eleven steps each. `fjord` is the main blue.
+Twenty scales, twelve steps each. `fjord` is the main blue.
 
 ![Color scales, dark theme](../images/color_scales_dark.png)
 

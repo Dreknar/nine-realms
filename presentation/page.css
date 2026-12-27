@@ -5,7 +5,7 @@ button{border:0}
 .roles button:hover{background:color-mix(in srgb,var(--solid) 14%,transparent)}
 .roles span,.steps,.note,.muted{color:var(--muted)}
 .links{margin-top:36px}
-.ramp{display:grid;grid-template-columns:104px repeat(11,minmax(0,1fr));align-items:center;font-size:15px}
+.ramp{display:grid;grid-template-columns:104px repeat(12,minmax(0,1fr));align-items:center;font-size:15px}
 .ramp button{height:38px;padding:0}
 .ramp button:hover,.ramp button:focus-visible{position:relative;z-index:1;outline:2px solid var(--ink);outline-offset:-2px}
 .ramp.lead{font-weight:700}.ramp.lead button{height:60px}
@@ -38,6 +38,6 @@ button{border:0}
 #toast{position:fixed;z-index:4;left:50%;bottom:24px;translate:-50% 0;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:12px;background:var(--ink);color:var(--page);opacity:0;visibility:hidden}
 #toast.visible{opacity:1;visibility:visible}
 @media(max-width:1080px){#states{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.ramp{grid-template-columns:78px repeat(11,minmax(0,1fr));font-size:13px}.steps span{font-size:13px;writing-mode:vertical-rl;justify-self:center}.scales_card{padding:16px 12px}.sample,.well{padding:14px}#terminal,#diff,#python{font-size:13px}}
+@media(max-width:760px){.ramp{grid-template-columns:78px repeat(12,minmax(0,1fr));font-size:13px}.steps span{font-size:13px;writing-mode:vertical-rl;justify-self:center}.scales_card{padding:16px 12px}.sample,.well{padding:14px}#terminal,#diff,#python{font-size:13px}}
 @media(max-width:520px){#states{grid-template-columns:minmax(0,1fr);gap:12px}.sample th,.sample td{padding-right:8px;font-size:14px}.push{padding-inline:12px}}
 @media(prefers-reduced-motion:no-preference){#toast{transition:opacity .15s,visibility .15s}}

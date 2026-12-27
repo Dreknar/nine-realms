@@ -8,126 +8,129 @@ Use roles in your code instead of raw scale steps. A role points to a different 
 
 | Role | Dark | Light | Usage |
 |---|---|---|---|
-| `background` | `black` #000000 | `white` #ffffff | Page and editor background. |
-| `surface` | `iron_950` #101316 | `iron_50` #eeeeef | Panels, cards, sidebars on background. |
-| `surface_raised` | `iron_900` #22262a | `iron_100` #d4d6d8 | Popovers, menus, table headers, inputs on surface. |
-| `surface_hover` | `iron_800` #353a3f | `iron_200` #c5c8cb | Hovered rows and menu items. Use with text only. |
-| `selection` | `fjord_800` #193b5f | `fjord_200` #b8c9dd | Selected text and rows. Use with text only. |
-| `line_highlight` | `fjord_950` #041324 | `fjord_50` #eaeff5 | Active line in the editor. |
-| `border_subtle` | `iron_800` #353a3f | `iron_200` #c5c8cb | Decorative dividers. Below 3:1, never the only cue. |
-| `border` | `iron_500` #848c94 | `iron_600` #606870 | Inputs and controls. 3:1 on background, surface and surface_raised. |
-| `text` | `iron_100` #d4d6d8 | `black` #000000 | Default text on background and every surface. |
-| `text_muted` | `iron_300` #b2b6bb | `iron_800` #353a3f | Secondary text on background and every surface. |
-| `text_subtle` | `iron_400` #9da4ab | `iron_700` #494f56 | Captions and placeholders on background, surface and surface_raised. |
-| `text_disabled` | `iron_600` #606870 | `iron_400` #9da4ab | Disabled labels only. Intentionally low contrast. |
-| `link` | `fjord_400` #7da7d6 | `fjord_600` #39699d | Links on background and surface. |
-| `focus_ring` | `rune_400` #7aacbe | `fjord_600` #39699d | Solid 2px focus ring on every surface. |
+| `background` | `niflheim_975` #0d141d | `white` #ffffff | Page and editor background. |
+| `surface` | `niflheim_950` #141c27 | `niflheim_50` #eef1f4 | Panels, cards, sidebars on background. |
+| `surface_raised` | `niflheim_900` #202b39 | `niflheim_100` #dadee5 | Popovers, menus, table headers, inputs on surface. |
+| `surface_hover` | `niflheim_800` #313f53 | `niflheim_200` #c8d0dc | Hovered rows and menu items. Use with text only. |
+| `selection` | `fjord_800` #234060 | `fjord_200` #c1d1e4 | Selected text and rows. Use with text only. |
+| `line_highlight` | `fjord_950` #0d1d2e | `fjord_50` #edf1f7 | Active line in the editor. |
+| `border_subtle` | `niflheim_800` #313f53 | `niflheim_200` #c8d0dc | Decorative dividers. Below 3:1, never the only cue. |
+| `border` | `niflheim_500` #849ab9 | `niflheim_600` #586d8a | Inputs and controls. 3:1 on background, surface and surface_raised. |
+| `text` | `iron_100` #dcdee0 | `black` #000000 | Default text on background and every surface. |
+| `text_muted` | `iron_300` #babfc5 | `iron_800` #3a3f45 | Secondary text on background and every surface. |
+| `text_subtle` | `iron_400` #a8afb7 | `iron_700` #4e555c | Captions and placeholders on background, surface and surface_raised. |
+| `text_disabled` | `iron_600` #656d75 | `iron_400` #a8afb7 | Disabled labels only. Intentionally low contrast. |
+| `link` | `fjord_400` #8cb1dc | `fjord_600` #456f9c | Links on background and surface. |
+| `focus_ring` | `rune_400` #89b6c6 | `fjord_600` #456f9c | Solid 2px focus ring on every surface. |
 
 ## Intents
 
 | Role | Dark | Light | Usage |
 |---|---|---|---|
-| `primary_fill` | `fjord_950` #041324 | `fjord_100` #cdd7e3 | Block background for main actions and active state. |
-| `primary_border` | `fjord_600` #39699d | `fjord_600` #39699d | Block frame for main actions and active state. 3:1 on its fill and background. |
-| `primary_text` | `fjord_300` #9db9d9 | `fjord_800` #193b5f | Text and icons for main actions and active state on its fill, background and surface. |
-| `primary_solid` | `fjord_600` #39699d | `fjord_700` #25507e | Strong fill for main actions and active state. Pair with primary_on_solid. |
-| `primary_solid_hover` | `fjord_700` #25507e | `fjord_800` #193b5f | Hover of primary_solid. |
+| `primary_fill` | `fjord_950` #0d1d2e | `fjord_100` #d6dfe9 | Block background for main actions and active state. |
+| `primary_border` | `fjord_600` #456f9c | `fjord_600` #456f9c | Block frame for main actions and active state. 3:1 on its fill and background. |
+| `primary_text` | `fjord_300` #a7c2e0 | `fjord_800` #234060 | Text and icons for main actions and active state on its fill, background and surface. |
+| `primary_solid` | `fjord_600` #456f9c | `fjord_700` #31567e | Strong fill for main actions and active state. Pair with primary_on_solid. |
+| `primary_solid_hover` | `fjord_700` #31567e | `fjord_800` #234060 | Hover of primary_solid. |
 | `primary_on_solid` | `white` #ffffff | `white` #ffffff | Text on primary_solid and its hover. |
-| `neutral_fill` | `iron_950` #101316 | `iron_100` #d4d6d8 | Block background for secondary actions and inactive state. |
-| `neutral_border` | `iron_600` #606870 | `iron_600` #606870 | Block frame for secondary actions and inactive state. 3:1 on its fill and background. |
-| `neutral_text` | `iron_300` #b2b6bb | `iron_800` #353a3f | Text and icons for secondary actions and inactive state on its fill, background and surface. |
-| `neutral_solid` | `iron_600` #606870 | `iron_700` #494f56 | Strong fill for secondary actions and inactive state. Pair with neutral_on_solid. |
-| `neutral_solid_hover` | `iron_700` #494f56 | `iron_800` #353a3f | Hover of neutral_solid. |
+| `neutral_fill` | `iron_950` #191c1f | `iron_100` #dcdee0 | Block background for secondary actions and inactive state. |
+| `neutral_border` | `iron_600` #656d75 | `iron_600` #656d75 | Block frame for secondary actions and inactive state. 3:1 on its fill and background. |
+| `neutral_text` | `iron_300` #babfc5 | `iron_800` #3a3f45 | Text and icons for secondary actions and inactive state on its fill, background and surface. |
+| `neutral_solid` | `iron_600` #656d75 | `iron_700` #4e555c | Strong fill for secondary actions and inactive state. Pair with neutral_on_solid. |
+| `neutral_solid_hover` | `iron_700` #4e555c | `iron_800` #3a3f45 | Hover of neutral_solid. |
 | `neutral_on_solid` | `white` #ffffff | `white` #ffffff | Text on neutral_solid and its hover. |
-| `info_fill` | `rune_950` #03161c | `rune_100` #ccd8dc | Block background for information. |
-| `info_border` | `rune_600` #327083 | `rune_600` #327083 | Block frame for information. 3:1 on its fill and background. |
-| `info_text` | `rune_300` #9bbcc8 | `rune_800` #123f4d | Text and icons for information on its fill, background and surface. |
-| `info_solid` | `rune_600` #327083 | `rune_700` #1e5668 | Strong fill for information. Pair with info_on_solid. |
-| `info_solid_hover` | `rune_700` #1e5668 | `rune_800` #123f4d | Hover of info_solid. |
+| `info_fill` | `rune_950` #0b1f25 | `rune_100` #d6e0e4 | Block background for information. |
+| `info_border` | `rune_600` #407486 | `rune_600` #407486 | Block frame for information. 3:1 on its fill and background. |
+| `info_text` | `rune_300` #a5c5d0 | `rune_800` #1f4450 | Text and icons for information on its fill, background and surface. |
+| `info_solid` | `rune_600` #407486 | `rune_700` #2c5b6b | Strong fill for information. Pair with info_on_solid. |
+| `info_solid_hover` | `rune_700` #2c5b6b | `rune_800` #1f4450 | Hover of info_solid. |
 | `info_on_solid` | `white` #ffffff | `white` #ffffff | Text on info_solid and its hover. |
-| `success_fill` | `yggdrasil_950` #07170a | `yggdrasil_100` #cfd9d0 | Block background for success. |
-| `success_border` | `yggdrasil_600` #43744e | `yggdrasil_600` #43744e | Block frame for success. 3:1 on its fill and background. |
-| `success_text` | `yggdrasil_300` #a2bea7 | `yggdrasil_800` #204228 | Text and icons for success on its fill, background and surface. |
-| `success_solid` | `yggdrasil_600` #43744e | `yggdrasil_700` #2e5a38 | Strong fill for success. Pair with success_on_solid. |
-| `success_solid_hover` | `yggdrasil_700` #2e5a38 | `yggdrasil_800` #204228 | Hover of success_solid. |
+| `success_fill` | `yggdrasil_950` #102014 | `yggdrasil_100` #d8e1d9 | Block background for success. |
+| `success_border` | `yggdrasil_600` #4c7858 | `yggdrasil_600` #4c7858 | Block frame for success. 3:1 on its fill and background. |
+| `success_text` | `yggdrasil_300` #abc7b2 | `yggdrasil_800` #284730 | Text and icons for success on its fill, background and surface. |
+| `success_solid` | `yggdrasil_600` #4c7858 | `yggdrasil_700` #375e42 | Strong fill for success. Pair with success_on_solid. |
+| `success_solid_hover` | `yggdrasil_700` #375e42 | `yggdrasil_800` #284730 | Hover of success_solid. |
 | `success_on_solid` | `white` #ffffff | `white` #ffffff | Text on success_solid and its hover. |
-| `warning_fill` | `brass_950` #1b1100 | `brass_100` #dcd5c9 | Block background for warning. |
-| `warning_border` | `brass_600` #81611e | `brass_600` #81611e | Block frame for warning. 3:1 on its fill and background. |
-| `warning_text` | `brass_300` #c6b391 | `brass_800` #4b3502 | Text and icons for warning on its fill, background and surface. |
-| `warning_solid` | `brass_600` #81611e | `brass_700` #654906 | Strong fill for warning. Pair with warning_on_solid. |
-| `warning_solid_hover` | `brass_700` #654906 | `brass_800` #4b3502 | Hover of warning_solid. |
+| `warning_fill` | `brass_950` #241a06 | `brass_100` #e3ddd2 | Block background for warning. |
+| `warning_border` | `brass_600` #826831 | `brass_600` #826831 | Block frame for warning. 3:1 on its fill and background. |
+| `warning_text` | `brass_300` #cdbd9c | `brass_800` #4e3b14 | Text and icons for warning on its fill, background and surface. |
+| `warning_solid` | `brass_600` #826831 | `brass_700` #67501e | Strong fill for warning. Pair with warning_on_solid. |
+| `warning_solid_hover` | `brass_700` #67501e | `brass_800` #4e3b14 | Hover of warning_solid. |
 | `warning_on_solid` | `white` #ffffff | `white` #ffffff | Text on warning_solid and its hover. |
-| `danger_fill` | `blood_950` #260706 | `blood_100` #e6d0cd | Block background for errors and destructive actions. |
-| `danger_border` | `blood_600` #a34440 | `blood_600` #a34440 | Block frame for errors and destructive actions. 3:1 on its fill and background. |
-| `danger_text` | `blood_300` #e0a59f | `blood_800` #621f1e | Text and icons for errors and destructive actions on its fill, background and surface. |
-| `danger_solid` | `blood_600` #a34440 | `blood_700` #832e2c | Strong fill for errors and destructive actions. Pair with danger_on_solid. |
-| `danger_solid_hover` | `blood_700` #832e2c | `blood_800` #621f1e | Hover of danger_solid. |
+| `danger_fill` | `blood_950` #2f1210 | `blood_100` #ecd9d7 | Block background for errors and destructive actions. |
+| `danger_border` | `blood_600` #9f514e | `blood_600` #9f514e | Block frame for errors and destructive actions. 3:1 on its fill and background. |
+| `danger_text` | `blood_300` #e4b0ab | `blood_800` #622c29 | Text and icons for errors and destructive actions on its fill, background and surface. |
+| `danger_solid` | `blood_600` #9f514e | `blood_700` #813c39 | Strong fill for errors and destructive actions. Pair with danger_on_solid. |
+| `danger_solid_hover` | `blood_700` #813c39 | `blood_800` #622c29 | Hover of danger_solid. |
 | `danger_on_solid` | `white` #ffffff | `white` #ffffff | Text on danger_solid and its hover. |
 
 ## Syntax
 
 | Role | Dark | Light | Usage |
 |---|---|---|---|
-| `syntax_comment` | `iron_500` #848c94 | `iron_600` #606870 | Comments. On background, surface and line_highlight. |
-| `syntax_punctuation` | `iron_300` #b2b6bb | `iron_700` #494f56 | Brackets, commas, separators. On background, surface and line_highlight. |
-| `syntax_operator` | `rune_400` #7aacbe | `rune_600` #327083 | Operators. On background, surface and line_highlight. |
-| `syntax_variable` | `iron_100` #d4d6d8 | `black` #000000 | Variables and plain code. On background, surface and line_highlight. |
-| `syntax_parameter` | `bone_200` #cbc7bf | `bone_700` #574d3b | Function parameters. On background, surface and line_highlight. |
-| `syntax_property` | `rune_200` #b7cbd3 | `rune_800` #123f4d | Object properties and fields. On background, surface and line_highlight. |
-| `syntax_keyword` | `fjord_400` #7da7d6 | `fjord_600` #39699d | Keywords and storage modifiers. On background, surface and line_highlight. |
-| `syntax_function` | `brass_400` #bb9f6a | `brass_700` #654906 | Function and method names. On background, surface and line_highlight. |
-| `syntax_type` | `verdigris_400` #7eaea7 | `verdigris_600` #39726b | Classes, types, interfaces. On background, surface and line_highlight. |
-| `syntax_string` | `plague_400` #a0a978 | `plague_600` #646c34 | Strings. On background, surface and line_highlight. |
-| `syntax_escape` | `rust_400` #ce9473 | `rust_600` #94542d | Escape sequences and regular expressions. On background, surface and line_highlight. |
-| `syntax_number` | `thistle_400` #c990a6 | `thistle_600` #8e506a | Numbers and booleans. On background, surface and line_highlight. |
-| `syntax_constant` | `warp_400` #b396c5 | `warp_700` #5d416e | Constants and enum members. On background, surface and line_highlight. |
-| `syntax_decorator` | `rust_500` #bb7851 | `rust_700` #753d1a | Decorators, annotations, macros. On background, surface and line_highlight. |
-| `syntax_tag` | `kraken_300` #adb4d7 | `kraken_700` #424a7b | Markup tags. On background, surface and line_highlight. |
-| `syntax_attribute` | `brass_400` #bb9f6a | `brass_700` #654906 | Markup attributes. On background, surface and line_highlight. |
-| `syntax_invalid` | `blood_400` #de8881 | `blood_600` #a34440 | Invalid or deprecated code. Add an underline. On background, surface and line_highlight. |
+| `syntax_comment` | `iron_500` #9199a2 | `iron_600` #656d75 | Comments. On background, surface and line_highlight. |
+| `syntax_punctuation` | `iron_300` #babfc5 | `iron_700` #4e555c | Brackets, commas, separators. On background, surface and line_highlight. |
+| `syntax_operator` | `rune_400` #89b6c6 | `rune_600` #407486 | Operators. On background, surface and line_highlight. |
+| `syntax_variable` | `iron_100` #dcdee0 | `black` #000000 | Variables and plain code. On background, surface and line_highlight. |
+| `syntax_parameter` | `bone_200` #d2cfc9 | `bone_700` #5a5345 | Function parameters. On background, surface and line_highlight. |
+| `syntax_property` | `rune_200` #c0d3da | `rune_800` #1f4450 | Object properties and fields. On background, surface and line_highlight. |
+| `syntax_keyword` | `fjord_400` #8cb1dc | `fjord_600` #456f9c | Keywords and storage modifiers. On background, surface and line_highlight. |
+| `syntax_function` | `brass_400` #c3ab7c | `brass_700` #67501e | Function and method names. On background, surface and line_highlight. |
+| `syntax_type` | `verdigris_400` #8cb8b1 | `verdigris_600` #44776f | Classes, types, interfaces. On background, surface and line_highlight. |
+| `syntax_string` | `plague_400` #abb388 | `plague_600` #697141 | Strings. On background, surface and line_highlight. |
+| `syntax_escape` | `rust_400` #d6a086 | `rust_600` #945b3f | Escape sequences and regular expressions. On background, surface and line_highlight. |
+| `syntax_number` | `thistle_400` #d19daf | `thistle_600` #90586d | Numbers. On background, surface and line_highlight. |
+| `syntax_boolean` | `heather_400` #c89fbf | `heather_600` #875b7e | Booleans and null. On background, surface and line_highlight. |
+| `syntax_constant` | `warp_400` #bca3cc | `warp_700` #614870 | Constants and enum members. On background, surface and line_highlight. |
+| `syntax_decorator` | `amber_400` #cda67d | `amber_700` #704b20 | Decorators, annotations, macros. On background, surface and line_highlight. |
+| `syntax_builtin` | `seidr_400` #b0a6d6 | `seidr_600` #6e6396 | Built-in functions and objects. On background, surface and line_highlight. |
+| `syntax_namespace` | `lichen_300` #b4c5aa | `lichen_700` #455c37 | Modules, packages and namespaces. On background, surface and line_highlight. |
+| `syntax_tag` | `kraken_300` #b6bddd | `kraken_700` #49507b | Markup tags. On background, surface and line_highlight. |
+| `syntax_attribute` | `brass_400` #c3ab7c | `brass_700` #67501e | Markup attributes. On background, surface and line_highlight. |
+| `syntax_invalid` | `blood_400` #e19892 | `blood_600` #9f514e | Invalid or deprecated code. Add an underline. On background, surface and line_highlight. |
 
 ## Diff
 
 | Role | Dark | Light | Usage |
 |---|---|---|---|
-| `diff_added_fill` | `yggdrasil_950` #07170a | `yggdrasil_100` #cfd9d0 | Added line background. |
-| `diff_added_highlight` | `yggdrasil_800` #204228 | `yggdrasil_200` #bccdbe | Added words inside the line. Use with text only. |
-| `diff_added_text` | `yggdrasil_400` #85af8d | `yggdrasil_700` #2e5a38 | Added marker in the gutter, on its fill. |
-| `diff_removed_fill` | `blood_950` #260706 | `blood_100` #e6d0cd | Removed line background. |
-| `diff_removed_highlight` | `blood_800` #621f1e | `blood_200` #e3bdb9 | Removed words inside the line. Use with text only. |
-| `diff_removed_text` | `blood_400` #de8881 | `blood_700` #832e2c | Removed marker in the gutter, on its fill. |
-| `diff_modified_fill` | `brass_950` #1b1100 | `brass_100` #dcd5c9 | Modified line background. |
-| `diff_modified_highlight` | `brass_800` #4b3502 | `brass_200` #d2c6b1 | Modified words inside the line. Use with text only. |
-| `diff_modified_text` | `brass_400` #bb9f6a | `brass_700` #654906 | Modified marker in the gutter, on its fill. |
+| `diff_added_fill` | `yggdrasil_950` #102014 | `yggdrasil_100` #d8e1d9 | Added line background. |
+| `diff_added_highlight` | `yggdrasil_800` #284730 | `yggdrasil_200` #c4d4c7 | Added words inside the line. Use with text only. |
+| `diff_added_text` | `yggdrasil_400` #92b99b | `yggdrasil_700` #375e42 | Added marker in the gutter, on its fill. |
+| `diff_removed_fill` | `blood_950` #2f1210 | `blood_100` #ecd9d7 | Removed line background. |
+| `diff_removed_highlight` | `blood_800` #622c29 | `blood_200` #e7c6c4 | Removed words inside the line. Use with text only. |
+| `diff_removed_text` | `blood_400` #e19892 | `blood_700` #813c39 | Removed marker in the gutter, on its fill. |
+| `diff_modified_fill` | `brass_950` #241a06 | `brass_100` #e3ddd2 | Modified line background. |
+| `diff_modified_highlight` | `brass_800` #4e3b14 | `brass_200` #d8cebb | Modified words inside the line. Use with text only. |
+| `diff_modified_text` | `brass_400` #c3ab7c | `brass_700` #67501e | Modified marker in the gutter, on its fill. |
 
 ## Charts
 
 | Role | Dark | Light | Usage |
 |---|---|---|---|
-| `chart_1` | `fjord_600` #39699d | `fjord_600` #39699d | Chart series 1. Assign in order, label directly. |
-| `chart_2` | `bone_400` #aca28f | `bone_600` #706551 | Chart series 2. Assign in order, label directly. |
-| `chart_3` | `rust_600` #94542d | `rust_800` #582c10 | Chart series 3. Assign in order, label directly. |
-| `chart_4` | `verdigris_600` #39726b | `verdigris_500` #5e978f | Chart series 4. Assign in order, label directly. |
-| `chart_5` | `warp_400` #b396c5 | `warp_800` #452e52 | Chart series 5. Assign in order, label directly. |
-| `chart_6` | `brass_500` #a68545 | `brass_500` #a68545 | Chart series 6. Assign in order, label directly. |
+| `chart_1` | `fjord_400` #8cb1dc | `fjord_700` #31567e | Chart series 1. Assign in order, label directly. |
+| `chart_2` | `bone_300` #c3beb4 | `bone_700` #5a5345 | Chart series 2. Assign in order, label directly. |
+| `chart_3` | `rust_600` #945b3f | `rust_800` #5a331f | Chart series 3. Assign in order, label directly. |
+| `chart_4` | `verdigris_500` #71a49c | `verdigris_600` #44776f | Chart series 4. Assign in order, label directly. |
+| `chart_5` | `warp_600` #7b5f8c | `warp_800` #493555 | Chart series 5. Assign in order, label directly. |
+| `chart_6` | `brass_500` #b0945d | `brass_600` #826831 | Chart series 6. Assign in order, label directly. |
 
 ## Terminal
 
 | Role | Dark | Light | Usage |
 |---|---|---|---|
-| `ansi_black` | `iron_900` #22262a | `black` #000000 | Terminal black. |
-| `ansi_red` | `blood_500` #cd6962 | `blood_700` #832e2c | Terminal red. |
-| `ansi_green` | `yggdrasil_500` #679971 | `yggdrasil_700` #2e5a38 | Terminal green. |
-| `ansi_yellow` | `brass_500` #a68545 | `brass_700` #654906 | Terminal yellow. |
-| `ansi_blue` | `fjord_500` #5d8ec4 | `fjord_700` #25507e | Terminal blue. |
-| `ansi_magenta` | `warp_500` #9d7bb2 | `warp_700` #5d416e | Terminal magenta. |
-| `ansi_cyan` | `rune_500` #5894a9 | `rune_700` #1e5668 | Terminal cyan. |
-| `ansi_white` | `iron_200` #c5c8cb | `iron_600` #606870 | Terminal white. |
-| `ansi_bright_black` | `iron_500` #848c94 | `iron_700` #494f56 | Terminal bright black. |
-| `ansi_bright_red` | `blood_400` #de8881 | `blood_600` #a34440 | Terminal bright red. |
-| `ansi_bright_green` | `yggdrasil_400` #85af8d | `yggdrasil_600` #43744e | Terminal bright green. |
-| `ansi_bright_yellow` | `brass_300` #c6b391 | `brass_600` #81611e | Terminal bright yellow. |
-| `ansi_bright_blue` | `fjord_400` #7da7d6 | `fjord_600` #39699d | Terminal bright blue. |
-| `ansi_bright_magenta` | `warp_400` #b396c5 | `warp_600` #78578b | Terminal bright magenta. |
-| `ansi_bright_cyan` | `rune_300` #9bbcc8 | `rune_600` #327083 | Terminal bright cyan. |
-| `ansi_bright_white` | `iron_50` #eeeeef | `iron_500` #848c94 | Terminal bright white. |
+| `ansi_black` | `niflheim_900` #202b39 | `black` #000000 | Terminal black. |
+| `ansi_red` | `blood_500` #d17e79 | `blood_700` #813c39 | Terminal red. |
+| `ansi_green` | `yggdrasil_500` #78a583 | `yggdrasil_700` #375e42 | Terminal green. |
+| `ansi_yellow` | `brass_500` #b0945d | `brass_700` #67501e | Terminal yellow. |
+| `ansi_blue` | `fjord_500` #719ccc | `fjord_700` #31567e | Terminal blue. |
+| `ansi_magenta` | `warp_500` #a88bbb | `warp_700` #614870 | Terminal magenta. |
+| `ansi_cyan` | `rune_500` #6da1b4 | `rune_700` #2c5b6b | Terminal cyan. |
+| `ansi_white` | `iron_200` #cdd0d3 | `iron_700` #4e555c | Terminal white. |
+| `ansi_bright_black` | `iron_500` #9199a2 | `niflheim_700` #42556e | Terminal bright black. |
+| `ansi_bright_red` | `blood_400` #e19892 | `blood_600` #9f514e | Terminal bright red. |
+| `ansi_bright_green` | `yggdrasil_400` #92b99b | `yggdrasil_600` #4c7858 | Terminal bright green. |
+| `ansi_bright_yellow` | `brass_300` #cdbd9c | `brass_600` #826831 | Terminal bright yellow. |
+| `ansi_bright_blue` | `fjord_400` #8cb1dc | `fjord_600` #456f9c | Terminal bright blue. |
+| `ansi_bright_magenta` | `warp_400` #bca3cc | `warp_600` #7b5f8c | Terminal bright magenta. |
+| `ansi_bright_cyan` | `rune_300` #a5c5d0 | `rune_600` #407486 | Terminal bright cyan. |
+| `ansi_bright_white` | `iron_50` #f0f1f2 | `iron_600` #656d75 | Terminal bright white. |

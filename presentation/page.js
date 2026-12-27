@@ -69,7 +69,7 @@
 ⟦keyword:class⟧ ⟦type:RuneForge⟧⟦punctuation::⟧
     ⟦comment:# Binds one node to the forge⟧
     ⟦property:node_name⟧⟦punctuation::⟧ ⟦type:str⟧
-    ⟦property:is_sealed⟧⟦punctuation::⟧ ⟦type:bool⟧ ⟦operator:=⟧ ⟦number:False⟧
+    ⟦property:is_sealed⟧⟦punctuation::⟧ ⟦type:bool⟧ ⟦operator:=⟧ ⟦boolean:False⟧
 
     ⟦keyword:def⟧ ⟦function:strike_rune⟧⟦punctuation:(⟧⟦parameter:self⟧⟦punctuation:,⟧ ⟦parameter:power_level⟧⟦punctuation::⟧ ⟦type:int⟧⟦punctuation:)⟧ ⟦operator:->⟧ ⟦type:str⟧⟦punctuation::⟧
         ⟦keyword:if⟧ power_level ⟦operator:>⟧ ⟦constant:MAX_RETRIES⟧⟦punctuation::⟧

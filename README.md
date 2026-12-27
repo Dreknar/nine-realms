@@ -10,10 +10,10 @@ Deep blue leads, backed by cold iron, tarnished gold and dried blood. Nothing is
 
 The name comes from the nine worlds of Norse mythology, joined by the ash tree Yggdrasil. The logo is a round shield with nine fields, one for each world.
 
-- **Two themes** built from the same colors: soft white on black, and black on white.
-- **13 scales with 11 steps** each, plus pure black and white.
-- **98 semantic roles** for interfaces, code, diffs, terminals and charts.
-- **Checked contrast:** 334 color pairs are tested on every build. See [accessibility](docs/accessibility.md).
+- **Two themes** built from the same colors: soft white on near-black navy, and black on white.
+- **20 scales with 12 steps** each, plus pure black and white.
+- **101 semantic roles** for interfaces, code, diffs, terminals and charts.
+- **Checked contrast:** 380 color pairs are tested on every build. See [accessibility](docs/accessibility.md).
 - **Plain files:** CSS custom properties and JSON, no dependencies.
 
 The pictures below follow your GitHub theme. The [gallery](docs/gallery.md) shows both themes together. For an interactive tour, download the repository and open `presentation/index.html` in a browser.
@@ -48,7 +48,7 @@ Without `data-theme`, the dark theme applies. The [usage guide](docs/usage_guide
 
 ### Color scales
 
-Thirteen scales, eleven steps each. `fjord` is the main blue.
+Twenty scales, twelve steps each. `fjord` is the main blue.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="images/color_scales_light.png">
@@ -58,18 +58,25 @@ Thirteen scales, eleven steps each. `fjord` is the main blue.
 | Scale | Color | Inspiration |
 |---|---|---|
 | `fjord` | Blue, the main color | Deep water under a winter sky |
+| `niflheim` | Slate blue | Mist over the frozen realm; grounds of the dark theme |
 | `rune` | Ice blue | Carved rune light, frost |
 | `kraken` | Indigo | The deep sea |
-| `iron` | Cool grey | Forged iron and ash |
-| `bone` | Warm grey | Bone and old parchment |
-| `verdigris` | Teal | Oxidised copper |
-| `yggdrasil` | Green | The world tree |
-| `plague` | Olive | Rot, moss, field uniforms |
-| `brass` | Gold | Tarnished trim |
-| `rust` | Orange | Corroded armour |
-| `blood` | Red | Dried blood, wax seals |
-| `thistle` | Wine rose | Faded heraldic cloth |
+| `seidr` | Blue violet | Threads of old witchcraft |
 | `warp` | Violet | Unnatural storm light |
+| `heather` | Plum | Heather on a dark moor |
+| `thistle` | Wine rose | Faded heraldic cloth |
+| `blood` | Red | Dried blood, wax seals |
+| `rust` | Orange | Corroded armour |
+| `amber` | Amber | Fossil resin in hearth light |
+| `brass` | Gold | Tarnished trim |
+| `mead` | Honey yellow | Mead in a drinking horn |
+| `plague` | Olive | Rot, moss, field uniforms |
+| `lichen` | Moss green | Lichen on standing stones |
+| `yggdrasil` | Green | The world tree |
+| `verdigris` | Teal | Oxidised copper |
+| `oak` | Brown | Weathered longship planks |
+| `bone` | Warm grey | Bone and old parchment |
+| `iron` | Cool grey | Forged iron and ash |
 
 All hex values are in [color scales](docs/color_scales.md).
 
